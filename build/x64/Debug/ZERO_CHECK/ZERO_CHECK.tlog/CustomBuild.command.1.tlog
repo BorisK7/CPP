@@ -1,0 +1,10 @@
+^D:\VSCODE\CPP\BUILD\CMAKEFILES\6C6539E8DBEC792BF868EF19722BF064\GENERATE.STAMP.RULE
+setlocal
+D:\VScode\CMake\bin\cmake.exe -SD:/VScode/CPP -BD:/VScode/CPP/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/VScode/CPP/build/MyOpenCVProject.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
